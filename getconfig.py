@@ -3,7 +3,6 @@ import re
 
 loopbacks = ['1.1.1.1', '2.2.2.2']
 
-
 for address in loopbacks:
 	device = {
 'device_type':'cisco_ios',
