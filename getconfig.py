@@ -5,11 +5,12 @@ loopbacks = ['1.1.1.1', '2.2.2.2']
 
 for address in loopbacks:
 	device = {
-'device_type':'cisco_ios',
+'device_type':'cisco_ios_telnet',
 'ip':address,
 'username':'admin',
 'password':'admin',
-'secret':'admin'
+'secret':'admin',
+'port':'23'
 }	
 	node = ConnectHandler(**device)
 	commanded = node.send_command('show ip bgp summary') 
